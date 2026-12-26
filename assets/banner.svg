@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="AstrShop">
+<rect width="1200" height="360" rx="24" fill="#0b0f17"/>
+<path d="M270 80 C280 150 310 170 370 180 C310 190 280 210 270 280 C260 210 230 190 170 180 C230 170 260 150 270 80 Z" fill="#e9c77b"/>
+<text x="460" y="190" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="110" font-weight="700" fill="#ffffff">Astr<tspan fill="#e9c77b">Shop</tspan></text>
+<text x="466" y="248" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" fill="#8b98ad">Telegram Stars &amp; Gifts shop bot</text>
+</svg>

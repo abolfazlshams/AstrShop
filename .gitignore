@@ -1,0 +1,8 @@
+.env
+*.sqlite3
+*.sqlite3-*
+stop.txt
+__pycache__/
+*.pyc
+.venv/
+*.log
